@@ -12,14 +12,14 @@
     ],
     "require": {
         "php": "~8.5.0 || ~8.6.0",
-        "phpstan/phpstan": "^2.3.7"
+        "phpstan/phpstan": "^2.4.0"
     },
     "require-dev": {
         "nette/di": "^3.2.9",
         "nette/neon": "^4.0.1",
         "nikic/php-parser": "^4.19.2 || ^5.9.0",
         "phpstan/phpstan-phpunit": "^2.1.7",
-        "phpunit/phpunit": "^13.4.8",
+        "phpunit/phpunit": "^13.5.1",
         "slam/php-cs-fixer-extensions": "^3.16.0"
     },
     "autoload": {
