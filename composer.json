@@ -18,8 +18,8 @@
         "nette/di": "^3.2.9",
         "nette/neon": "^4.0.1",
         "nikic/php-parser": "^4.19.2 || ^5.9.0",
-        "phpstan/phpstan-phpunit": "^2.1.8",
-        "phpunit/phpunit": "^13.5.1",
+        "phpstan/phpstan-phpunit": "^2.1.10",
+        "phpunit/phpunit": "^13.5.2",
         "slam/php-cs-fixer-extensions": "^3.16.0"
     },
     "autoload": {
