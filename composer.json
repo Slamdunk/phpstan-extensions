@@ -19,7 +19,7 @@
         "nette/neon": "^4.0.1",
         "nikic/php-parser": "^4.19.2 || ^5.9.0",
         "phpstan/phpstan-phpunit": "^2.1.11",
-        "phpunit/phpunit": "^13.5.4",
+        "phpunit/phpunit": "^13.5.5",
         "slam/php-cs-fixer-extensions": "^3.16.0"
     },
     "autoload": {
